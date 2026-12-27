@@ -13,11 +13,22 @@ export default defineConfig({
   build: {
     target: 'esnext',
     sourcemap: false,
+    chunkSizeWarningLimit: 1200,
     rollupOptions: {
       output: {
-        manualChunks: {
-          'react-vendor': ['react', 'react-dom'],
-          'three-vendor': ['three', '@react-three/fiber', '@react-three/drei'],
+        manualChunks(id) {
+          if (id.includes('node_modules/three/')) {
+            return 'three-core';
+          }
+          if (id.includes('node_modules/@react-three/drei/')) {
+            return 'three-drei';
+          }
+          if (id.includes('node_modules/@react-three/fiber/')) {
+            return 'three-fiber';
+          }
+          if (id.includes('node_modules/react/') || id.includes('node_modules/react-dom/')) {
+            return 'react-core';
+          }
         },
       },
     },
