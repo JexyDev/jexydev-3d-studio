@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "description": "JexyDev - Interactive 3D Autonomous Engineering Studio",
+  "license": "MIT",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

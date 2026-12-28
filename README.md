@@ -115,3 +115,9 @@ npm run build
 
 **Jeremy Darrell Andreas** — `github.com/JexyDev`  
 Bogor / Bandung, Indonesia · Asia/Jakarta (UTC+07:00)
+
+---
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
