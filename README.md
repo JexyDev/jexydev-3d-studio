@@ -1,6 +1,6 @@
 # JexyDev — Interactive 3D Autonomous Engineering Studio
 
-> **Live Demo:** [https://jexydev-3d-studio.vercel.app](https://jexydev-3d-studio.vercel.app)
+> **Live Demo:** [https://jexydev.github.io/jexydev-3d-studio/](https://jexydev.github.io/jexydev-3d-studio/)
 
 An interactive 3D visualization of Jeremy Darrell Andreas's (`JexyDev`) 24/7 Autonomous Engineering Pipeline, built with Vite + React 18 + TypeScript + Three.js (`@react-three/fiber`, `@react-three/drei`) + Tailwind CSS.
 
